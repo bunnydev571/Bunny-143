@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bunnydev571.github.io/Bunny-143/sitemap.xml
